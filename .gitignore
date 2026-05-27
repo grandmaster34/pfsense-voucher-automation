@@ -1,0 +1,19 @@
+# Local configuration and secrets
+config.inc
+.env
+*.key
+*.pem
+*.private
+
+# Runtime data
+recipients.txt
+vouchers.db
+*.db
+voucher.log
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
